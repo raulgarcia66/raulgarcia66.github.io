@@ -5,9 +5,12 @@ permalink: /presentations/
 author_profile: true
 ---
 
-* **Population-Based Lung Cancer Screening Guidelines Under Heterogeneous Patient Responses**
+* **Hierarchical Decision Making in Lung Cancer Screening**
   * INFORMS Annual Meeting - Nov 2026, San Francisco, CA; Oct 2025, Atlanta, GA
   * International Conference on Stochastic Programming (ICSP) - Jul 2025, Champs-sur-Marne (Paris), France
+
+* **A Simpler Decomposition Algorithm for A Class of Mixed-Integer Bilevel Programs**
+  * MIP Workshop 2026 (poster) - May 2026, University of Connecticut, Stamford, CT
 
 * **QALY-Maximizing Personalized Surveillance Imaging for Head-and-Neck Cancer Patients Treated with Definitive Radiotherapy**
   * AI in Health Conference - Operations Research in Cancer Care Workshop - Sep 2025, Ken Kennedy Institute at Rice University, Houston, TX
