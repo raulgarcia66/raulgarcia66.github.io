@@ -24,7 +24,7 @@ My [Google Scholar page](https://scholar.google.com/citations?user=zEP4GUoAAAAJ&
 
 \*\* denotes mentored undergraduate students
 
-* **Population-Based Lung Cancer Screening Guidelines Under Heterogeneous Patient Responses** <br />
+* **Hierarchical Decision Making in Lung Cancer Screening** <br />
   **Raul Garcia**, Andrew J. Schaefer, Iakovos Toumazis
 
 * **A Finite Test Set for Mixed-Integer Programs** <br />
